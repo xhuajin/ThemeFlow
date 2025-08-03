@@ -1,0 +1,12 @@
+{
+  "ID": "64fc1eeb-9878-40ba-90dd-7513e04a106f",
+  "ActionKeyword": "th",
+  "Name": "ThemeFlow",
+  "Description": "This plugin allows you to switch your windows app theme between light/dark mode.",
+  "Author": "Huajin",
+  "Version": "1.0.0",
+  "Language": "python",
+  "Website": "https://github.com/xhuajin/ThemeFlow",
+  "IcoPath": "Images\\app.png",
+  "ExecuteFileName": "main.py"
+}
